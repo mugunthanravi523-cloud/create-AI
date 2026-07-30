@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-dark: #09090B;
+    --surface-dark: #18181B;
+    --card-dark: rgba(24, 24, 27, 0.75);
+    --border-dark: rgba(255, 255, 255, 0.08);
+    --primary-purple: #7C3AED;
+    --secondary-blue: #3B82F6;
+    --text-main: #FAFAFA;
+    --text-muted: #A1A1AA;
+    --accent-success: #10B981;
+    --accent-error: #EF4444;
+  }
+
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Universal Custom Firefox Scrollbars */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
+  }
+}
+
+/* Glassmorphism Design System Components */
+.glass-sidebar {
+  background: rgba(24, 24, 27, 0.65);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.glass-card {
+  background: rgba(24, 24, 27, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-composer {
+  background: rgba(24, 24, 27, 0.7);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.glass-composer:focus-within {
+  border-color: rgba(124, 58, 237, 0.4);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5), 0 0 25px rgba(124, 58, 237, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.user-gradient-bubble {
+  background: linear-gradient(135deg, #7C3AED 0%, #3B82F6 100%);
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.25);
+}
+
+/* Background Ambient Lighting */
+.bg-glow-purple {
+  background: radial-gradient(circle at 15% 20%, rgba(124, 58, 237, 0.15) 0%, transparent 50%);
+}
+
+.bg-glow-blue {
+  background: radial-gradient(circle at 85% 80%, rgba(59, 130, 246, 0.12) 0%, transparent 50%);
+}
+
+.bg-vignette {
+  background: radial-gradient(circle at center, transparent 40%, rgba(9, 9, 11, 0.8) 100%);
+}
+
+/* WebKit Premium Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 58, 237, 0.5);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Scrollbar Utility Classes */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 58, 237, 0.5);
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Syntax Highlighting overrides for Highlight.js / CodeBlocks */
+.hljs {
+  background: transparent !important;
+  color: #E2E8F0 !important;
+}
+
+.hljs-keyword, .hljs-selector-tag, .hljs-subst {
+  color: #C084FC !important;
+  font-weight: 600;
+}
+
+.hljs-string, .hljs-title, .hljs-section, .hljs-attribute, .hljs-literal, .hljs-template-tag, .hljs-template-variable, .hljs-type, .hljs-addition {
+  color: #6EE7B7 !important;
+}
+
+.hljs-comment, .hljs-quote, .hljs-deletion, .hljs-meta {
+  color: #64748B !important;
+  font-style: italic;
+}
+
+.hljs-number, .hljs-regexp, .hljs-literal, .hljs-bullet, .hljs-link {
+  color: #60A5FA !important;
+}
+
+.hljs-variable, .hljs-template-variable, .hljs-tag, .hljs-name {
+  color: #F472B6 !important;
+}
